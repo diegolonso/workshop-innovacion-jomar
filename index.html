@@ -251,8 +251,8 @@ document.querySelector('#certificate').onclick=async()=>{
   // Escudo oficial proporcionado: se inserta la imagen, no un logotipo inventado.
   pdf.setFillColor(255,255,255);pdf.circle(39,31,21,'F');
   pdf.addImage(officialLogo,'PNG',18,10,42,42);
-  txt('Colegio Bilingüe',w/2,20,18,{font:'times',bold:true});
-  txt('Leonardo Da Vinci',w/2,30,18,{font:'times',bold:true});
+  txt('Institución Educativa',w/2,20,16,{font:'times',bold:true});
+  txt('José Manuel Restrepo Vélez',w/2,30,17,{font:'times',bold:true});
   pdf.setDrawColor(...gold);pdf.setLineWidth(.5);pdf.line(101,36,196,36);
   // Medallón decorativo sin apariencia de firma o sello de autenticación.
   pdf.setFillColor(234,185,72);pdf.circle(263,29,19,'F');
